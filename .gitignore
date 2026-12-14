@@ -1,0 +1,121 @@
+# ==========================================
+# Python & Virtual Environments
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+
+# ==========================================
+# Jupyter Notebooks & Visualizations
+# ==========================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Graphviz / computational graph renders (e.g., micrograd)
+*.gv
+*.gv.pdf
+*.gv.png
+*.gv.svg
+
+# ==========================================
+# PyTorch, Models & Checkpoints
+# ==========================================
+*.pt
+*.pth
+*.pwf
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+
+# Common model & checkpoint folders
+checkpoints/
+models/
+saved_models/
+weights/
+
+# ==========================================
+# Datasets & Large Data Files
+# ==========================================
+data/
+datasets/
+raw_data/
+processed_data/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.arrow
+*.npy
+*.npz
+*.tfrecord
+*.lmdb
+*.db
+*.sqlite
+*.sqlite3
+
+# ==========================================
+# Experiment Tracking & Logs
+# ==========================================
+logs/
+runs/
+lightning_logs/
+wandb/
+mlruns/
+.neptune/
+tensorboard/
+events.out.tfevents.*
+*.log
+
+# ==========================================
+# IDEs, Linters & OS Files
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# OS generated
+.DS_Store
+Thumbs.db
+desktop.ini
