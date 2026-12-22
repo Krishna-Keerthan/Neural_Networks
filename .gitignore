@@ -90,6 +90,7 @@ processed_data/
 *.db
 *.sqlite
 *.sqlite3
+*.pdf
 
 # ==========================================
 # Experiment Tracking & Logs

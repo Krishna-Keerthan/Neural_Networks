@@ -1,0 +1,1007 @@
+Transformation of Technology; How the Changing Nature of Technology is Transforming the World Prof.Dr. Hasan CANPOLAT
+The main features of the changing nature of the technologies that give rise to World 3.0 are that
+they are smart, autonomous, distributed, fast, connected, digital and humanistic.
+Autonomy is the most important difference that distinguishes the technologies that created World
+3.0 from the technologies of previous periods. The cycle of autonomy created by new technologies
+means that it can lead to more innovations, offering a platform for scientific and technological
+innovations. This phenomenon makes the Earth 3.0 era fundamentally different from the Bronze Age
+or the Steel Age. Fast planes can't help build faster planes, but fast computing and AI technologies are
+helping to build much faster computers.
+Speed is the most obvious and effective feature of the changing nature of technology. While at
+first technological progress was systematic and intermittent, the scientific and technological
+innovation that has emerged in the 21st century and is increasing at an exponential rate is more
+concentrated and generates more profound effects in terms of its impact. The transition from a
+factory-based economy to a computer-based economy is much more traumatic than our ancestors'
+transition from a farm-based economy to a factory-based economy.
+It represents the smart nature of new technologies, synaptic computers and AI applications, which
+are the most disruptive technologies of the World 3.0 world. When these technologies are combined
+with robotics and autonomous vehicle technologies, new destructive applications will emerge, the
+consequences of which cannot be predicted in advance.
+However, the most important difference and the most destructive feature of new technologies
+compared to previous periods is that they have the potential to change human nature. Throughout
+history, people have sought to improve their talents and extend their lives in various ways. However,
+humanistic technologies; It offers the most concrete proposals so far.
+Connectivity, which constitutes an important characteristic of new technologies, refers to the fact
+that our world has become "hyper-connected" as a result of the advancement in communication
+technologies, with the continuous increase in interdependence between the elements that make up
+the system. Now, both people and objects are constantly connected on the network, and the
+connection creates a radical effect on our world with its economic, social and political effects.
+A network society is rising on a global scale on digital networks. The internet of things (IoT) now
+connects billions of devices in real-time, from automobiles and hospital beds to power grids, water
+station pumps, kitchen ovens, and agricultural irrigation systems.
+In the next stage, people will be able to connect directly to each other with devices with BrainMachine technology, and then with Brain-Brain technology.
+Another important element that accompanies increased connectivity and speed is
+decentralization. With the effect of distributed technologies, the nature of the industrial economy,
+companies, the state, communication, transportation, production and money, which have a central
+character, is changing and a distributed economy is emerging, and for the first time in history,
+communication, energy and production are out of the control of states and large companies.
+Digital technologies are changing the nature of the state and society as well as the economy.
+Governments use digital technologies to improve public services on the one hand, and for surveillance
+and control on the other.
+The ownership of disruptive technologies that brought about the World 3.0 era creates a greater
+dominance than nuclear power, and in this respect, critical technologies stand out as the new
+geopolitical power in the World 3.0 era. The struggle for land and fossil fuels in previous ages is now
+being waged for technology ownership, which is the core of the Earth 3.0 era. The ownership of
+critical technologies that cause transformation has passed under the control of a small number of
+technoglobal companies in the western world and a small number of authoritarian countries,
+especially China. This situation creates great inequalities, similar to the monopolization of states on
+land in the agricultural age and companies on machinery and capital in the industrial age.
+Developments in the field of information electronics and data technologies, which are currently in
+the smart technologies group, are the technologies with the most disruptive effects. In the second
+group, there are humanistic technologies that have the potential to change human nature. The digital
+technologies in the third group are augmented reality, metaverse and blockchain technologies, which
+affect and change the nature of sectors such as trade, education, health and entertainment.
+Distributed technologies, which are in the fourth group and include production, energy and
+autonomous technologies, are responsible for the emergence of the new distributed economy by
+bringing the end of the industrial economy.
+
+Smart Technologies and the Transformation of Computing
+While the agricultural age is based on soil, the industrial age is based on machines and fossil fuels,
+the digital age is based on chip and data technologies. The intelligent and autonomous nature of these
+technologies, which are based on World 3.0 and are aimed at processing, storing, transmitting and
+analyzing data, is now leading to potentially disruptive developments in the field of computer
+electronics.
+The smart and autonomous nature of the new generation transistors is due to the fact that they
+can operate faster and with lower power consumption than traditional silicon transistors by using new
+generation materials (liquid metal, GaN, Nanomagnetic), and with the developments in this new
+generation chip design, the development of synaptic computers that can learn and program
+themselves by taking the synaptic structure of the brain as an example has been paved.
+Synaptic computers, developed based on next-generation chips, use artificial neural networks
+called neural networks, which model the interactions of nerve cells in the human brain. In this way,
+synaptic computers can perform operations such as learning, problem solving and perception more
+naturally and quickly, unlike traditional computers.
+IBM, one of the leading companies developing chip technology, has been working in the field of
+next-generation Synaptic computers and next-generation chip development for a long time. The IBM
+Synapse project, supported by DARPA, aims to model the interactions of nerve cells in the human
+brain and make computer systems look like artificial neural networks.
+The project is based on IBM's TrueNorth chip technology. IBM TrueNorth is a chip technology
+specifically designed to perform neural network operations. Unlike traditional computer architectures,
+TrueNorth uses a neural network architecture that includes millions of nerve cells. This neural network
+architecture consists of small processing units (neurosynaptic cores) that work in parallel, similar to
+how artificial neural networks work.
+Quantum computer technology, which is expected to have much more disruptive effects in the
+field of new generation computer technologies, is a technology that uses quantum-mechanical
+phenomena such as superposition and entanglement to perform calculations. When this technology is
+combined with the synaptic computer approach and artificial intelligence technologies, it can be said
+that this development will be the most decisive and disruptive technology in the coming years.
+On the other hand, the idea of integrating living neurons into artificial chips to create Synthetic
+Biological Intelligence (SBI), which was previously confined to the realm of science fiction, has now
+reached a place within the reach of human innovation.
+This technology, which is currently being studied at the laboratory level and has achieved
+successful results, will potentially mean the emergence of silico-biological computers and Synthetic
+Biological Intelligence, which far exceed the performance of existing computer technologies.
+Theoretically, generalized SBI could precede artificial general intelligence (AGI) due to the inherent
+efficiency and evolutionary advantage of biological systems, creating far more disruptive and
+revolutionary consequences.
+Chip Wars
+The effects of new generation chip and computer technologies, which fall into the category of
+emerging technologies, have not yet emerged. However, there is currently a great struggle over
+existing chip technologies.
+While almost all industries are dependent on existing chip technologies, all other countries in the
+world except Taiwan, China, South Korea and the USA lack chip production capacity and must rely on a
+globalized supply chain for their microelectronics needs.
+Initially, the US encouraged China to upgrade its technology. Throughout the Carter
+administration and during Obama's early years, the U.S. stance toward China's economy and the
+science and technology ecosystem was positive. Washington assumed that with this strategy, China
+would help modernize its economy and align its political system with Western liberal norms. However,
+this stance has changed since Obama's final years, in the face of China's aggressive strategy on the
+international stage, China's technological rise, and its ever-increasing role in the world economy and
+politics. Now, a technology cold war is taking place between the USA and China based on chips.
+The United States is doing its best to maintain and expand its superiority in critical technologies.
+Accordingly, although relevant institutions and companies advocated a more strategic and aggressive
+approach to technology competition, Trump initially limited only telecom companies ZTE and Huawei
+from purchasing goods and services that were a direct product of US technology.
+According to the National Security Strategy published during the Biden era; "China is the only
+country that can reshape the international order, and Xi Jinping wants to do so in a way that is
+fundamentally incompatible with US interests. The United States ultimately needs to outdo China in
+the fields of technological, economic, political, military, intelligence and global governance".
+In line with this policy, the Biden administration has limited the ability of Chinese firms to import
+high-end chips and the consumables to make them, and prohibited US firms and US individuals from
+helping to upgrade Chinese manufacturing capacity. The goals of the Biden administration's
+technology policy are twofold. On one hand, it is trying to encourage domestic production and
+innovation by investing in technological infrastructure and R&D for businesses through the Chips and
+Science Act. On the other hand, it is trying to protect the areas where it has technological superiority
+over China with export controls.
+As a result, Chinese firms like SMIC were able to produce 7nm chips before the bans, but it would
+be very difficult to do so without American technology. The impact of these restrictions will become
+more permanent in the coming years, significantly delaying the technological development of China's
+manufacturing capacity.
+China has been pouring hundreds of billions of dollars into semiconductor production companies
+for a long time to reduce its dependence on foreign sources, but the desired progress has not been
+achieved. China, which now has to replace its existing machine stocks and struggle even for
+maintenance, will be much more difficult to move forward as its chip ecosystem will no longer have
+access to frontier technologies.
+Therefore, the Biden administration's efforts to limit China's technological development mean
+directly touching the spinal nerve for the CCP. Ultimately, President Biden's technology policy will be
+judged on two things: Can the United States maintain its supremacy in critical technologies? And could
+US political moves put the US and China on a path to conflict in Taiwan?
+As an answer to the first question, it is not clear at the moment how effective the new restrictive
+policies will be in the long run. When it comes to war risks, it is more difficult to predict the
+consequences. In any conflict scenario, China's economy could suffer from a 30% GDP downturn due
+to global trade disruptions and the inevitability of severe sanctions.
+In addition, war conditions can cause hundreds of billions of dollars in damage to finely tuned
+production equipment. Even if the PRC somehow captures Taiwan without a scratch on the
+equipment, such an attempt would have similar results to cutting the chicken that lays the golden
+eggs, since Taiwan and the PRC together are heavily dependent on global imports, which the world
+will certainly heavily restrict.
+It is also very difficult to assume that the employees of the semiconductor manufacturing
+company in Taiwan will be happy to work under the Chinese state. Ultimately, the Biden
+administration's actions have put the US and China in a technology rivalry that will last for years.
+However, there are some restrictions on America's implementation of its strategy. Because Beijing is
+not completely empty-handed. China can respond to this move of the USA with a strong card in its
+hand, that is, by restricting the export of rare earths, which are the raw materials of many critical
+technologies.
+Rare earths are used in the production of a range of technological products, including missile and
+aircraft guidance and control systems, advanced optical technologies, radar, sophisticated smart
+weapons, telecommunications, mobile phones, computer hard drives and medical imaging equipment,
+as well as green technology such as electric vehicle engines and wind turbines.
+China looks at the issue of rare earth resources from the perspective of a "comprehensive national
+strategy", and in this context, it has developed a national rare earth resource stockpile system,
+established a rare earth resource storage base, and enacted a rare earth resource protection law.
+Although China controls less than 40% of the world's rare earths, in line with this strategic approach, it
+has become dominant in the global market over time by subsidizing the relocation of companies in the
+rare earth supply chain to China and through the acquisition of foreign firms.
+The USA, which was the world leader in rare earth element production from the 1960s to the
+1980s, is now importing rare earth elements largely from China. Today, the Mountain Pass mine in
+California is the only operational mine in the USA that mines rare earth metals, but the extracted
+materials are again sent to China for processing.
+The PRC's decision to impose an embargo on rare earth exports to Japan has prompted the United
+States, which was already concerned about its dependence on China for rare earth minerals, and led
+to decisions to reduce Chinese dependence. In 2020, under President Donald Trump, 35 minerals
+essential to the U.S. economy and national security were identified. A month after taking office,
+President Biden issued his own Executive Order, essentially reinforcing the actions President Trump
+had set. However, China's control of the supply of refined rare earths, which are used in many areas of
+high-tech production in the short term, undermines the superiority and security of the United States
+and its allies. It's a race against time.
+Data Technologies
+Data and Information Analytics Technologies encompass the acquisition, storage, and analysis of
+large data sets with advanced analytical methods to provide predictions, information, and
+recommendations, and is another technology as important as chip technologies in the World 3.0 era.
+In this field, data storage, security and data management technologies have become a vital issue for
+countries. There are currently very important developments in the field of data storage technologies.
+Some of the latest storage technologies include:
+• Holographic Data Storage: Holographic data storage is a technology that allows data to be
+recorded in three dimensions on a holographic film. This technology can provide higher
+storage capacity and faster data access.
+• DNA Data Storage: DNA data storage is a technology used to store data on DNA molecules.
+This technology has a high storage density at exceptional capacity and could potentially be
+well-suited for long-term data retention.
+• MRAM: (Magnetoresistive Random Access Memory) is a technology used to store data in
+magnetic fields. This technology can provide higher speed and lower power consumption.
+• Quantum Data Storage: Quantum data storage is a technology used to store data using
+particles called quantum bits (qubits). This technology can provide a higher storage capacity
+and higher data security.
+• 3D NAND Flash Memory: 3D NAND flash memory is a technology used to store data in a threedimensional structure. This technology can provide a higher storage capacity and lower cost.
+In the age of World 3.0, where data protection has become a vital priority in all sectors, all
+countries have put data security at the center of internal security and foreign policy. In this regard,
+especially authoritarian states have started to take the data very seriously. Russian President Vladimir
+Putin and Chinese leader Xi Jinping believe that the 21st century belongs to the countries that control
+communication platforms and dominate the development of data-driven technologies such as artificial
+intelligence.
+Since the introduction of the internet in China in the 1990s, China has imposed heavy restrictions
+on market access for foreign media and technology companies thanks to its censorship and
+propaganda system. Russia is following China's lead. These regimes are not content with just taking
+control of local internet spaces, they are eagerly undermining rival countries through disinformation
+campaigns and hacking, and trying to steal the intellectual property and databases of foreign
+organizations.
+Russian interference in the US election may be the most well-known case of one state using
+sensitive political and social information to attack another, but it is by no means the only example.
+Security officials believe that the theft of financial and personal information from approximately 147
+million Americans by hackers originated in China. This breach not only demonstrated the vulnerability
+of U.S. government systems to hostile actors but also provided China with enormous resources. This
+operation provided the Chinese with detailed and organized information on almost half of the
+American population.
+On the other hand, in countries where data is held and managed by private companies, it is not an
+easy task to make data and technology regulations and create national security policies that are not
+contrary to democratic and capitalist values. In the private sector, access to data creates a lucrative
+cycle. More data allows companies to build better applications, which makes them more profitable
+and allows them to collect more data and make money.
+The role of technology firms in protecting national security interests is a controversial and difficult
+issue. It has a complex system of many democracies and industry-specific requirements for data
+protection and privacy. A national information strategy in democratic countries may sound Orwellian,
+or indeed Orwellian. Over the past decade, China has systematically invested in U.S. firms developing
+data-driven technologies, but now the U.S. is tightening its foreign investment rules. New regulations
+have made it difficult for foreign investments in high-tech firms with sensitive data treasures. Today,
+creating a purposeful data security strategy has become a vital task for national security. However, as
+important as or even more important than data security strategy is the inevitable rise of AI.
+How Artificial Intelligence is Transforming the World
+In the field of data technologies, Artificial intelligence (AI) is the most disruptive technology that
+has become a symbol of the new era. There are different types of AI, some of which include:
+• Machine Learning: A type of AI that allows computers to learn on their own using data. This
+method can create a model that is optimized for optimal results for a system, without human
+intervention.
+• Deep Learning: A machine learning method designed to solve complex problems using
+artificial neural networks. This method creates multi-layered artificial neural networks,
+especially used in the field of image and audio processing.
+• Natural Language Processing: A type of AI that allows computers to understand and interpret
+human language. This technology is used in applications such as chatbots, voice assistants,
+and language translation systems.
+Some visionaries predict that when the "Singularity" comes, the world as we know it will literally
+end. That is, the point at which AI is sophisticated and intelligent enough to take over the entire world
+as a whole. This is a future scenario where machines program and control other machines. Another
+scenario is human-AI integration through AI and brain communication technology.
+Although it is not clear at the moment which scenario will come to life, it is certain that the
+increase in the learning and intelligent ability of machines thanks to AI will transform our world. As the
+integration of AI into enterprise systems, decision support systems, cyber defense systems, and
+autonomous vehicles increases, it will increase the speed and impact of decision-making processes to
+an extent previously unimaginable. AI has become capable of many things, including creating works of
+art, designs, books, and its destructive effects have emerged even now in many sectors, especially
+banking, insurance, publishing and design.
+Thanks to this technology, the developing natural language processing technology is being
+deployed in self-driving cars and trucks, efficient and responsive infrastructure, and intelligent medical
+and living systems, which is significantly changing how people interact with machines and, in turn,
+people's daily lives.
+The disruptive impact of AI will increase at an unpredictable rate when integrated with Quantum
+computing. Quantum-based superfast computers will allow unlimited amounts of data to be
+processed and produce smarter AI systems. In this respect, AI is a priority R&D area in the commercial
+world, and many countries are making significant investments.
+By 2030, the contribution of artificial intelligence to the global economy is estimated to be 16
+trillion dollars. A technology that is even more powerful than today's artificial intelligence is the
+"Artificial General Intelligence" technology, which was developed to do any mental task that a human
+can do and more. The development of AGI may be possible in the next 10 years, and no one can
+predict its devastating effects at the moment. However, a superiority in this area can usher in an era
+of dominance for the possessing country at a higher level than the period of nuclear superiority.
+The most striking warning in this regard comes from the developers of this technology. Sam
+Altman, executive at OpenAI, the artificial intelligence firm behind ChatGPT, warns that the arrival of
+artificial general intelligence is inevitable and says that artificial general intelligence poses an
+existential threat to humanity. Sam Altman pointed out during a hearing in the U.S. Congress in May
+that government intervention will be crucial in managing the risks that come with AI.
+In this context, he said that a possible way to prevent artificial intelligence harms would be to
+introduce licensing and testing requirements for the development of artificial intelligence, and for this,
+the creation of an artificial intelligence licensing agency called the Office for AI Safety and
+Infrastructure Security (Oasis) in the USA could be beneficial.
+In a joint letter written in May, leaders in the AI industry, including Altman, warned that AI-related
+risks should be minimized. Sam Altman reminded that the international community has come together
+under the umbrella of the International Atomic Energy Agency to supervise nuclear power and
+activities all over the world, and also brought up the proposal to establish an international institution
+similar to the International Atomic Energy Agency to supervise this technology.
+Although Altman has not yet reached the stage he suggests, sensitivity on this issue is spreading
+globally. The first "artificial intelligence law" in the world was adopted by the European Parliament in
+June 2023. Under the law regulating the design, use and sale of artificial intelligence, its systems, facial
+recognition through smart cameras will be prohibited in public spaces.
+In the regulation, artificial intelligence was defined in four main categories: "low risk, limited risk,
+high risk and unacceptable". The law includes the following regulations:
+-Spam filters and minimal risk AI such as video games will be allowed.
+-Limited-risk AI, such as chatbots on banking or airline websites, must comply with transparency
+obligations.
+-High-risk artificial intelligence, such as self-driving vehicles and robotic surgery, will be subject to
+strict controls.
+-The use of artificial intelligence for social scoring will be strictly prohibited. For example, systems
+that analyze citizens' behavior and evaluate it on this basis will not be allowed, as is the case in China.
+Final negotiations are expected to be completed early next year, with the law coming into force
+from 2024.
+Humanistic Technologies and Human Transformation; Human 2.0
+Although previous technological revolutions have transformed every aspect of life, there has been
+no development for human nature. However, now the integration of the human brain with machines
+and the developments in the direct communication of human brains with each other
+it has the potential to reshape human evolution. In this respect, humanistic technologies (HT) are at
+least as disruptive, if not more so, than AI.
+Ray Kurzweil, a renowned futurist and inventor who pioneered technologies in this field,
+introduced a concept known as "Human 2.0." This concept envisions a future where humans
+transcend their biological limitations through the integration of advanced technologies and
+enhancements.
+Ray Kurzweil's concept of Human 2.0 suggests that through the application of emerging
+technologies such as artificial intelligence, genetic engineering, nanotechnology, and robotics, humans
+can enhance their physical and cognitive abilities beyond what is naturally achievable.
+Ray Kurzweil's concept of Human 2.0 aligns with the broader philosophy of transhumanism, which
+advocates for the ethical use of technology to transcend human limitations and enhance human
+capabilities. Transhumanism is a philosophical and intellectual movement that explores the ethical
+implications of using technology to enhance human capabilities beyond natural limitations. AI aims to
+push the boundaries of human potential through the integration of emerging technologies, including
+genetic engineering, nanotechnology, and neuroenhancements.
+The Human 2.0 concept deals with human-technology integration in three different dimensions.
+1.Technological Integration: emphasizes the integration of advanced technologies into the human
+body and mind. This includes the development of wearable devices, brain-computer interfaces, and
+nanobots that can enhance cognitive functions, memory, and sensory perception.
+2.Biological Enhancement: envisions the use of genetic engineering and biotechnology to
+overcome genetic limitations and enhance human physical capabilities.
+Gene editing has the potential to treat and cure genetic diseases, increase agricultural yields, and
+even create new forms of biodegradable materials. Combined with advances in fields such as synthetic
+biology, biosensors, regenerative medicine, and advancements in 3D printing technologies, it opens up
+new possibilities for enhancing human performance, producing organs, and even creating entirely new
+forms of life.
+3.Cognitive Enhancement: proposes the enhancement of human intelligence through the use of
+artificial intelligence and neurotechnologies. This includes the development of brain implants,
+cognitive prosthetics, and neural networks that can enhance cognitive functions, memory, and
+learning abilities.
+Within the framework of the Human 2.0 concept, important developments are taking place in the
+field of HT. We can group them under the headings of brain-machine interfaces, augmented humanity
+and humanoid technologies.
+Brain-Machine Interfaces
+There are two areas of technological advancement in this area. Brain-Machine Interfaces (BMA)
+and Brain-Brain Interfaces (BBA). BMAs have the potential to redefine current medical treatments and
+detect signs of many deadly diseases early by continuously monitoring brain patterns. Upon detection
+of an anomaly, the BMA can alert the user and provide information about the detected abnormality.
+Eventually, these technologies will be able to correct certain brain signals on their own, without our
+intervention.
+Another popular practice of the BMA is to give a voice to those who have lost the ability to speak
+by converting thoughts into speech. Speech synthesizers and AI are used to detect these brain
+patterns and translate them into intelligible speech.
+Researchers from Columbia University have developed a system that transforms thoughts into
+dialogue using a deep neural network. The goal was to create a direct communication pathway to the
+brain, based on the brain patterns of the person imagining the conversation. This technology is
+promising for those with communication barriers caused by rare circumstances or accidents. This can
+also help patients suffering from temporary speech disorders recover. For example, BMA devices are
+being studied to help ALS patients communicate effectively.
+In the future, BMA technology will allow us to access our minds, similar to how we access the file
+explorer on our computers. If it is possible to skip the learning curve by increasing intelligence and
+memory, this will bring about a great change in the structure of learning institutions.
+In 2017, Elon Musk announced Neuralink, which aims to use invasive BMAs to connect people to
+computers. The chip developed by Neuralink contains a thin network of wires and electrodes, which
+are used to measure the activity of brain cells and transfer them to the computer. In this way, brain
+signals can be read by the computer and at the same time computer signals can be sent to the brain.
+One of the main concerns with invasive implants is the high risks associated with implanting this
+technology directly into the brain. While invasive approaches have many benefits, the implantation of
+a device in the brain makes many people skeptical of the procedure. Also, with the rise of this
+technology, someone's brain will become a future security and privacy concern.
+Combined with advances in VR technology, it will be possible to get sensory sensation from what
+you interact with in VR and be able to move around in virtual space without the need for a controller,
+as BMAs can give sensory feedback and the ability to read your thoughts.
+
+Brain-Brain Interface (BBA) is a very disruptive and currently developing technology that allows
+people's brains to communicate directly with each other and may provide telepathic abilities in
+communicating with other people. If you put brains together, you can create an organic computer that
+calculates intuitively with experience. This is a development that could pave the way for creating a
+new type of computing method and the collective mind.
+Augmented Humanity
+In recent years, advances in technology have brought us closer than ever to the real-life creation
+of "Cyborgs", that is, a being that is part human and part machine, previously used in the field of
+science fiction. The rise of the idea of cyborgs offers many potential benefits to humanity. Limbs
+integrated into the human body, 3D printed organs can restore mobility and independence to those
+who have lost limbs due to injury or disease. On the other hand, there are serious studies on the
+creation of superhumans through the combination of humans and machines. This technology has an
+important counterpart in many industries and especially in the military field
+Humanoids and Avatars
+Another emerging technology that has the potential to change human nature is humanoid
+technologies. Today, humanoid robots are designed to resemble humans in appearance and behavior,
+equipped with AI and sensors that enable them to interact with and learn from their environment.
+The potential uses for humanoid robots are vast, ranging from healthcare to manufacturing to
+entertainment. They can perform tasks that are too dangerous or difficult for humans and can be used
+to extend human capabilities beyond their natural limits. With this technology, it is possible that in the
+future we will be able to control other complex machines with our thoughts. Humanoid robots could
+lead to the displacement of human workers, particularly in industries such as manufacturing and retail.
+Digital avatars are used to interact with others in virtual environments. They can be customized to
+look and behave as the user intended, and they can be used to communicate with others from
+anywhere in the world. The potential uses for avatars are vast, ranging from gaming to education to
+remote work. They can be used to connect physically separated people and can be used to expand
+human capabilities beyond their natural limits.
+However, these technologies raise very serious questions. For example, companies that have
+access to your brain's data are more intrusive into the person's privacy and can access it without you
+realizing it. As we move into the future, the possibility of maliciously hijacking our experiences without
+our knowledge is a development that requires close attention.
+However, as humans and machines continue to merge, the line between what is human and what
+is machine becomes increasingly blurred. As humanoids become more advanced, it is important to
+consider the ethical and societal implications of these technologies. It also raises questions about the
+ethical and legal implications of creating beings that are neither fully human nor fully machine.
+In this respect, it is of great importance for the future of humanity to show the sensitivity that has
+emerged in AI technologies in HT and to impose very strict regulations on the development of these
+technologies.
+Digital Technologies and Sectoral Transformations
+Digital Technologies were showing their impact in every field in society or economy. The pandemic
+had an accelerating effect on digitalization, and during the lockdowns, many consumers who
+previously did not want to rely too heavily on digital apps and services had to change their habits
+almost overnight. In the process, all the major online companies have expanded, and some companies
+that were slow to adopt digitalization before the shutdown are now moving fast to do as much as
+possible remotely.
+The effects of digitalization have devastating effects on health and education. Healthcare is one of
+the most heavily regulated industries in the world, but pandemic conditions have removed some of
+the regulatory and legal barriers associated with the adoption of telemedicine.
+Digital technologies have enabled remote monitoring and telemedicine, allowing doctors and
+patients to communicate and share data without the need for physical visits. This has provided greater
+access to healthcare services, especially for those in rural or remote areas.
+In the future, it is certain that more medical diagnostics and monitoring will be conducted
+remotely. Technologies such as clothing, sensors, and smart toilets that can perform health analyses
+and home diagnostics will accelerate the trend of health data.
+Digitalization is radically changing the nature of commerce. All elements, from wholesalers to
+retailers, are organized horizontally rather than hierarchically, creating new global markets that
+market goods collaboratively rather than top-down. Digital markets bring another dimension to
+commerce. The website hosts chat rooms, coordinates online craft shows, and conducts seminars,
+allowing sellers and buyers to interact, exchange ideas, customize products, and create social bonds
+that can last a lifetime. Giant global corporations cannot compete with such cordial one-to-one
+relationships with standardized products on assembly lines operated by global corporations.
+Digital Twin Technology and Virtualization of Production
+In recent years, we have witnessed 'digital transformation' in most areas of our lives, and this
+transformation has brought about profound changes in our societies. The way of tracking,
+collaborating, and communicating with data or transactions has been changed and improved by digital
+technology. But previous digitalization technologies; It was transforming the digitization process for
+records and communications, our written texts, payment checks into digital objects, and this was not a
+digitalization that left permanent products in our lives. Today, digitalized objects do not disappear,
+they continue to exist and work. This is a dynamic and interactive technology that pairs digital objects
+with physical objects.
+In this sense, a digital twin of a product is a virtual replica of the product that exhibits its behavior
+in the real physical world. Digital twins help detect problems, test new settings, simulate all kinds of
+scenarios, in short, everything that needs to be done in the physical world can be done in the virtual
+world.
+Today, we can see that digital twins are mainly used in the Internet of Things, engineering, and
+manufacturing. Testing on a digital twin built with data from complex products that are costly and
+difficult to test in real life allows the product to be tested in an easy way before releasing it to the
+physical world.
+It is understandable how a change in a manufacturing process to meet quality and yield demands
+can affect cost or schedule. To cope with the demands of working time, worker safety, and higher
+productivity, technicians can be informed about the current working situation, how to implement
+proper maintenance procedures, what problem they can solve.
+It is clear that virtual testing processes have an advantage over their real-world counterparts.
+These testing processes can be based on model-based software, virtual product models, or avatar
+usage. With virtual systems, instead of producing expensive and untested prototypes and then making
+time-consuming and costly additions, companies can use advanced simulations to avoid design errors
+and serious problems that follow one another. Thus, in addition to saving costs, the quality and safety
+of the products increase, and the time to market is shortened.
+The application areas of simulation technologies extend to a much wider area in nuclear energy
+facilities, radioactive waste storage facilities or oil drilling platforms. These technologies play a crucial
+role in space travel, which is a high-cost and risky activity. A remarkable example of this is the
+successful landing of the spacecraft Curiosity on Mars in August 2012.
+As the power and accuracy of simulation technologies increase, not only physical but also
+functional properties are becoming a part of the picture. Simulations can now account for data such as
+heat flow, fluid dynamics, radiation, material fatigue, electromagnetic properties much more
+accurately. The applications reveal not only Curiositiy, but also its impact in various parts of the world,
+from gas turbines and cars to airplanes and skyscrapers. The development of these capabilities creates
+an economy where products are optimized after being born and tested in the virtual world.
+Virtual Reality (VR) and Metaverse Technologies
+The widespread adoption of digital technologies such as VR, AR, and the Metaverse across
+multiple industries is leading to the emergence of new business models and the transformation of
+existing ones. Until a few years ago, it was thought that virtual reality (VR) only appealed to addicted
+video game players, but now the situation has changed radically. In healthcare, surgeons and their
+assistants are now starting to wear VR headsets to visualize the best way to perform complex types of
+surgeries. Psychologists use VR as a therapy for patients with fear of heights, vertigo, anxiety
+disorders, and post-traumatic stress disorder.
+VR proves effective in stimulating motor functions for people with lesions in certain areas of the
+brain. Researchers in South Korea have found that VR equipment can be used to carry important and
+appropriate impulses to an individual's nervous system, thereby harnessing neuroplasticity to
+stimulate both the motor and cognitive systems.
+In the healthcare sector, as well as in education and e-commerce, VR technology will have a very
+transformative effect on the nature of work. Since the beginning of the COVID-19 pandemic, remote
+work has now become an integral part of the daily workforce. The shift in work culture means that
+everyday moments that could historically occur in an office are being replaced by virtual alternatives.
+But people demand far more personal and connected interaction than is provided in the 2D
+internet world. The metaverse goes beyond VR technology and responds to this demand by offering a
+3D environment.
+The metaverse world promises to bridge the gap between both the physical and digital worlds,
+bringing together technologies such as AR, VR, Blockchain, 5G, edge computing, and AI. When this
+technology becomes widespread, the transformation in the nature of work that began during the
+pandemic will accelerate. Employees of the same company spread around the world will have the
+potential to meet in the metaverse to brainstorm highly creative levels to solve problems. They will
+move into a 'virtual office' and meet their colleagues without leaving the comfort of their homes,
+wearing only a pair of glasses.
+The metaverse will fundamentally change the nature of education. Regardless of their real-life
+location, teachers and students can meet in a virtual space through a virtual reality headset.
+Metaverse 'e-commerce' will have a completely transformative effect. When shopping in the
+metaverse, you can try on, touch or even smell the things you'll get. If you're shopping for home décor
+in the metaverse, you can place the item in your digital home to see how it looks before you actually
+buy it, and you can try it on.
+The sports and exercise industry will also undergo a great transformation. The metaverse will
+bring the freedom to exercise effectively without leaving your living room. In the metaverse, you can
+schedule appointments and meet with your personal trainer. You can exercise without being disturbed
+by the noise, movements and presence of other people.
+The entertainment industry will also be directly affected by Metaverse technology. Now viewers
+can now go to concerts, parks, or gaming centers in the metaverse and visit the zoo, or they can even
+choose to actually be one of the animals. There are more ways in which the metaverse will impact the
+world. Ultimately, it will revolutionize almost all aspects of the digital economy. People now believe in
+the promises of this technology and are investing in metaverse technology by buying virtual real
+estate.
+When Meta CEO Mark Zuckerberg first announced his vision for the metaverse, it was not met
+with such high interest, but it is estimated that the market value of the metaverse will reach
+approximately $800 billion by 2025.
+According to some experts, the Metaverse is not about us, but about Zuck himself. He wants to
+solve his own mortality problem, and he wants to do that by literally building the virtual paradise.
+To understand the rise of metaverse technology, we need to understand its effects on the digital
+economy, as well as how the wealthy techno class truly believes they can upload their consciousness
+before they die.
+The wealthy techno class has long been known for their obsession with eternal life, and
+Zuckerberg, who has now spent much of his life turning people into datasets, may want his
+consciousness to exist forever in the digital world of his design.
+If Zuckerberg's quest to become a digital god is indeed present, his effort in establishing a
+Zuckerverse will certainly surpass his colleagues' petty dreams of extending their mortal bodies for a
+few more years beyond the real-life line.
+But Zuckerberg needs an unlimited amount of data to become a digital god. In this respect, better
+rewards are promised to those who contribute more data and effort to keep the digital paradise that
+is intended to be created running.
+People in the digital universe generously give Meta what is asked of them in applications. In the
+virtual realm, faces, bodies, and ideas are constantly being remolded and altered to fit digital
+demands.
+
+The Search for a New Philosophy of Technology
+The big question for the future of powerful technologies is: whether they are economic entities
+that must ultimately be governed by market principles, or whether they are political in nature and
+therefore must be governed by democratic norms and principles. In the long run, our answer to this
+question will significantly affect the course of the world and democracy.
+The importance of this question becomes most evident when Twitter, the world's most influential
+social media platform, is bought by one man for clearly political purposes. But the challenge isn't
+limited to Musk or even social media. Something bigger is happening. Part of the problem is being
+ubiquitous. Gone are the days when we could shut down our laptops and try to get away from
+technology in the safety of the analog world. Digital devices now surround us everywhere. Throughout
+our lives, an increasing number of everyday objects – buildings, infrastructure, furniture, household
+appliances – are connected to the internet, allowing us to interact with us and machines silently and
+continuously
+The problem is not just that digital systems are becoming more common. They now mediate
+almost every action, word and exchange. Our access to basic social goods – credit, housing, welfare,
+educational opportunity, jobs – is increasingly determined by hidden design and algorithms of
+uncertain origin.
+The digital world of life is a delicate social system that connects people, markets, powerful
+machines, and vast amounts of data in a vast web of complexity.
+The political consequences are obvious to anyone who wants to see them: those who own and
+control the most powerful digital technologies will increasingly write the rules of society. Software
+engineers are becoming social engineers. The digital is political.
+We are not the first generation to witness the rise of a new form of social power. In every era,
+people have struggled for the "dominant goods" that enable one group to dominate the others. In the
+world 3.0 era, digital technology is the most important dominant commodity. It enables those who
+own and control it to exercise power outside of traditional channels of political or legal influence.
+We can fairly ask if we are intellectually prepared for the emerging world. New forms of power
+require new political philosophies, but philosophical responses to the challenges of digital technology
+have been surprisingly slow to arrive. In the 1990s and 2000s, the political philosophy of the internet
+was mainly dominated by cyber-utopianism or the Ideology of unbridled economic liberalism. But
+after 2016, when voters chose Trump and Brexit, it became clear that we were just focusing on trees,
+but missing out on the broader jungle of social change.
+In the realm of politics, the instinct to jump into regulatory "solutions" without first doing the
+work of finding philosophical clarity is understandable, but ultimately useless. The decisions we make
+over the next decade will have lasting political significance; Subsequent generations will look back and
+try to understand why we set society on this course.
+In this context, we can see, albeit dimly, the political fault lines that are being drawn for this
+century; digital nationalists who see powerful technologies as a tool for national greatness; Digital
+liberals who want to organize the digital world according to the concepts of rights and consent; digital
+socialists who want to see the most powerful technologies under public ownership; digital capitalists
+who advocate the complete marketization of the digital sphere and, through it, the rest of society,
+digital republicans who see the central problem of politics as the concentration of unaccountable
+power and see the primary purpose of law as the reduction of this accountability.
+For Republicans, the challenge presented by digital technology is not Musk or Zuckerberg; It is the
+idea that people who master technologies will dominate society. In a digital republic, there must be
+appropriate checks and balances in the exercise of digital power. These can take familiar forms:
+certification systems for powerful technologies; professional qualifications and duties for strong
+individuals; appeals against important algorithmic determinations; inspection and surveillance systems
+for high-risk products and platforms. In other industries, such measures are common.
+But when it comes to regulating technology, these proposals are seen as heretical. This is because,
+for the last few decades, digital technology has been regulated only within the paradigm of market
+individualism. This paradigm views the market not only as a source of productive innovation but also
+as a reliable regulator that self-corrects the worst excesses of market participants.
+This way of thinking about technology emphasizes consumer choice, hostility to government
+power, and individual responsibility. In short, it treats digital technology not as a political phenomenon
+to be governed by rules and norms, but as an economic phenomenon to be governed by the rules and
+norms of the market.
+The first step to becoming a digital republican is to recognize that this tension between capitalism
+and democracy will be one of the most prominent political battlegrounds of the digital age. The
+second step is to argue that the balance has shifted too far to one side.
+The questions that arise with Musk's takeover of Twitter are structural in this respect. It would be
+foolish to fixate on the qualities of Musk, Zuckerberg, or anyone else who dominates the news on a
+given day. We cannot know how they will behave in the future and who will eventually replace them,
+what technologies that have not yet been invented may eventually be under their command.
+All we know is how to think about the threat that the power of digital technology can pose to
+freedom and democracy. This affects us all. In this sense, the question for Digital Republicans is not
+whether Musk or Zuckerberg will make the "right" decision with the power they have, but why that
+power is allowed.
+Technology Exceptionalism
+With the increase in press coverage of Big Tech's role in society in recent years, variations of a
+very common defense are being heard from tech leaders: "We do more than we do Harm. This is an
+irrelevant argument from the tech industry, which decides on its own about what it builds means to
+the rest of us, that flouts the basic principles of democratic governance.
+What is known as "technology" actually presents a two-faced image. On the one hand, technology
+represents everything good about contemporary capitalism, it produces delightful new products, it
+produces enormous new treasures of wealth.
+On the other hand, the harms caused by "technology" have become all too familiar: facial
+recognition technology disproportionately misidentifies people, reinforces racist stereotypes, fuels
+political polarization, smartphones harm mental health, and more.
+Despite these criticisms, Silicon Valley has managed to build an anti-regulation fortress around
+itself in recent years, which is the myth that "technology" is somehow fundamentally different from all
+other industries that came before.
+This argument, known as "Technology Exceptionalism," is based on the ideological views of tech
+leaders about both themselves and the government. This ideology is based on the belief that those
+who choose to classify themselves as "tech companies" deserve a different set of rules and
+responsibilities than the rest of the private sector.
+For tech leaders, "disruption" has been made a kind of holy grail as an acceptable byproduct of
+innovation. "Move fast and break things" was Facebook's original slogan. An entire generation of
+"innovators" grew up believing that technology was the key to changing the world for the better, that
+the founders' visions of how to do this were unquestionably correct, and that government
+intervention would only hinder this engine of growth and prosperity, or worse, their desired future
+innovations.
+However, just as the conveniences brought by plastics do not give the chemical industry the right
+to poison our rivers and skies, the conveniences produced by technology should not exempt
+companies from the calculation of today's harms.
+The United States has a long history of corporate giants battling regulations. In the first half of the
+20th century, a consensus was formed on the need to regulate industries that were left to their own
+devices. along with the widespread fraud of the pharmaceutical industry, he was instrumental in the
+creation of the Food and Drug Administration in 1906. Likewise, the collapse of Wall Street in 1929 led
+to the creation of the Securities and Exchange Commission. environmental plunder, spurred the
+creation of the Environmental Protection Agency in 1970.
+However, from the late 1970s onwards, a backlash against regulation began to emerge. The trend
+of deregulation began with transportation services (trucking and airlines) and over the next two
+decades became a bipartisan project to deregulate a number of industries. This trend culminated in
+the Gramm-Leach-Bliley Act of 1999, which deregulated the financial services industry. However, this
+deregulation led to the global financial crisis in 2007.
+Silicon Valley reached maturity and dominance during this anti-regulation era, absorbing the
+dominant liberal market fundamentalism from the 1980s onwards. In this context, regulation has
+become the enemy of "innovation", which soon emerged as a by-product of "technology" as a whole.
+For an entire generation of entrepreneurs, incited by market fundamentalists, the right to
+"unauthorized innovation" has become the central dogma.
+The second argument is based on the idea that future innovations that have not yet been realized,
+perhaps not imagined, will compensate for the damages of today's technology. In this sense,
+"technology" does not refer to an industrial segment, but to an attitude towards the future.
+Why is this important? First, the forward-looking stance of tech companies has become a way to
+make a financial claim. Technology companies, especially startups, have started to be evaluated
+financially not on the basis of current real revenues, but on the basis of future revenues they can
+generate as a result of innovations that are not yet there. The best example of this logic is Tesla, which
+has less than 3% of the global market share in the automotive industry but has positioned itself as a
+"technology" firm, achieving a valuation higher than Toyota, Daimler, Volkswagen, Honda, Ford,
+General Motors and BMW combined.
+But the designation of a firm as "technology" has another impact that is more important than the
+financial benefits accrued to its investors. The term is used by tech firms against regulations as an
+argument to imply that their current activities should be judged by the benefits they promise in the
+future, rather than the social costs and benefits they currently produce. Technology exceptionalism is
+an ideology that serves to give technology companies a competitive advantage by removing the
+regulatory burden that all other industries must accept in this sense.
+In order to have a healthy discussion about how to properly regulate technology, we must
+dismantle its mythology that technology is different from all other industries and therefore current or
+future good outweighs its current negative externalities. They should be exempted from responsibility
+for their harms, recognizing the argument they have developed that the positive aspects of innovation
+far outweigh the potential negatives and therefore should not be hindered by government
+intervention, while allowing them to continue accumulating power, wealth, and control over our daily
+lives.
+A basic principle should be clear: Technology companies should take responsibility for the
+damages they create. The purpose of regulation is to make negative externalities costly for the
+companies that produce them. However, Technology sees itself fundamentally as being about
+reducing burdens. This tension complicates the relationship between technology and regulatory.
+This is, in essence, an inherently political decision, as it requires a discussion about what (i.e.,
+values) and not about how (i.e. efficiency).
+It is a government's job to protect its citizens as well as to help the economy grow, innovation
+flourish, and the private sector thrive. What matters now is that the government not only acquires the
+technological literacy that will enable it to effectively assess the harms caused by technologies, but
+also devises regulatory strategies that are as agile as technology companies, which must be explicitly
+regulated.
+New Powers of Geopolitics; Technology Companies
+States have been the main actors in global affairs for nearly 400 years. This is starting to change,
+as a handful of big tech companies are competing with them for geopolitical influence. The
+competition and interaction between states and these new geopolitical actors will define the
+economic, social and political life of the 21st century. The largest technology companies are building
+the backbone of the digital world and also ruling this world. What will be the situation of states vis-àvis the largest technology companies is one of the most important questions in geopolitics today.
+After the January 6 Capitol riot, Amazon, Apple, Face-book, Google and Twitter showed that they
+were no longer just big companies, but that they were in control of the course of society, the economy
+and the nation. After rioters stormed the US Capitol on January 6, Facebook and Twitter suspended
+President Donald Trump's accounts for his posts praising the rioters. Major financial services apps such
+as PayPal have stopped processing payments for accounts that fund travel expenses to Washington,
+D.C. for the Trump campaign and Trump's supporters. The pace of these tech companies' responses is
+in stark contrast to the weak response from U.S. governing bodies.
+Tech companies are increasingly shaping geopolitics and the global landscape in which
+governments operate. Although Europe wants to play in this game, its companies do not have the size
+or geopolitical influence to compete with their American and Chinese counterparts. However, much of
+the analysis of the U.S.-China technological rivalry portrays tech companies as foot soldiers in a
+conflict between hostile countries. But tech companies aren't just tools in the hands of governments.
+For example, none of their actions in the immediate aftermath of the Capitol insurrection were
+ordered by the government or law enforcement. These were private decisions made by non-profit
+corporations that exercised power over the codes, servers, and regulations under their control.
+It's time to start thinking of big tech companies as similar to states, which have a huge impact on
+technologies and services that will determine how countries project economic and military power,
+shaping the future of work. Political scientists use a wide range of concepts to classify governments,
+such as "democracies," "autocracies," and "hybrid regimes." However, they do not have such a tool to
+understand Big Tech.
+To understand how the geopolitical struggle for influence between tech firms and governments
+will play out, it's essential to grasp the nature of these corporations' power. It is a huge power to
+directly affect the livelihoods, relationships, security and even thought patterns of billions of people
+around the world.
+In the near future, the era of state domination over communication may be ended by big-tech. In
+this respect, the power of the former East India Company and Big Oil giants can never compete with
+the global presence of today's technology firms. The tools at their disposal are unique in global affairs,
+which is why governments have such a hard time controlling them.
+Today's largest technology firms have two critical advantages that allow them to exert geopolitical
+influence. First, they have a primary impact on the digital space they create. People are increasingly
+living their economic, social and political lives in this digital space that governments do not and cannot
+fully control. The consequences of this fact concern almost all aspects of civil, economic and private
+life.
+In many democracies today, the ability of politicians to gain followers on Facebook and Twitter
+unlocks the money and political support needed to win elections. For the new generation of
+entrepreneurs, Amazon's marketplace and Web hosting services, Apple's app store, Facebook's ad
+targeting tools, and Google's search engine have become essential to building a successful business.
+Big Tech is even transforming human relationships. Technology companies guide how people
+spend their time, what professional and social opportunities they pursue, and ultimately what they
+think. This power will only grow as social, economic, and political institutions continue to shift from
+the physical world to the digital realm.
+The second way these tech companies are different is that they provide a cohesive spectrum of
+both digital and real-world products needed to run a modern society. Currently, four companies —
+Alibaba, Amazon, Google, and Microsoft — account for the bulk of the world's demand for cloud
+services to core computing infrastructure. In addition to having the world's leading search engine and
+the most popular smartphone operating system, Google's parent company, Alphabet, is engaged in
+healthcare, drug development, and autonomous vehicles.
+Amazon's expanding e-commerce and logistics network equips millions of people with essential
+consumer goods. In China, Alibaba and Tencent dominate payment systems, social media, video
+streaming, e-commerce, and logistics. They are also investing in important projects for the Chinese
+government, such as the Digital Silk Road, which aims to bring submarine cables, telecommunications
+networks, cloud capabilities, and applications needed to manage a digital society to emerging markets.
+Private sector tech firms also provide national security, a role traditionally reserved for
+governments. When Russian hackers breached US government agencies and private companies last
+year, Microsoft, not the National Security Agency or US Cyber Command, was the first to discover and
+block the intruders.
+In response to the ever-increasing power and influence of global companies, there is currently a
+rising reaction towards Bigtech at the global level. Whether it's China's recent moves targeting Alibaba
+and Ant Group and one of the world's largest IPOs ever; the EU's attempts to regulate personal data,
+Aiyi and big tech companies; The numerous anti-trust bills introduced in the U.S. House of
+Representatives or India's regulations on foreign social media companies are reflections of this
+reaction. However, these reactions have a very limited effect. As the "all-seeing" "data sphere" that
+corporations control grows, the ability to control it goes beyond the reach of states.
+In addition, because technology companies provide important digital and real-world goods and
+services, they risk shooting themselves in the foot if measures by states that fail to provide these
+things lead companies to stop their operations.
+In the United States, considering the dysfunction of Congress and the powerful lobbying power of
+Silicon Valley, it seems difficult to implement far-reaching new regulations that could pose a serious
+threat to digital giants. On the other hand, politicians in both Brussels and Beijing are trying to channel
+the power of the biggest tech companies in pursuit of national priorities.
+The EU, which has been pushing for more sovereignty over the digital space, seems to be luckier
+not giving way to digital giants like the US and China have. Using this chance, the EU passed a
+comprehensive data protection law in 2018 that restricts the transfer of personal data outside the
+union and threatens heavy fines for companies that fail to protect the sensitive information of EU
+citizens.
+To do this, a new regulatory package in Brussels would give the European Commission new
+powers to penalize internet platforms over illegal content, control high-risk AI practices and
+potentially dismantle technology companies by EU bureaucrats.
+Influential member states like France are also calling for technology-driven industrial policies,
+including billions of euros in government funding. The aim is to develop alternatives to the largest
+cloud platforms based on "European values", contrary to current opinions. However, this is a big
+gamble. Creating and maintaining digital space on a large scale is expensive. The world's leading cloud
+service providers can invest billions of dollars in R&D every year. Alphabet, Amazon, Apple, Facebook
+and Microsoft spent a combined $109 billion on research and development in 2019. This is roughly
+equal to Germany's total public and private R&D spending over the same period, and more than
+double the amount spent by the UK government and private sector that year.
+If European states want to gain more control over the technology sector, they will have to invest
+much more money. But even if governments are willing to fund these digital capabilities themselves,
+money is only part of the picture.
+Arguably, a separate struggle is required to assemble the engineering and other capabilities
+needed to design, maintain, operate, and grow the complex cloud infrastructure, AI applications, and
+other systems that enable these technologies to operate at scale.
+Achieving and maintaining global leadership in areas such as cloud computing or semiconductors
+requires large and sustainable financial and human capital investments. It also requires close
+relationships with customers and other partners in complex global supply chains. Today's modern
+semiconductor plants can cost more than $15 billion each, requiring teams of highly trained engineers
+to install and operate them.
+The orientations of technology companies are no less diverse than the states they compete with.
+There are three distinct trends driving the geopolitical stances of tech companies. These can be
+grouped as globalism, nationalism and techno-utopianism.
+Globalists are firms, including Apple, Facebook, and Google, that have built their empires by
+operating on a truly international scale. These companies are working to create a digital space on a
+global scale, making their business assets and revenue streams independent of a physical region.
+China's global firms, such as Alibaba, ByteDance and Tencent, also have a ruthless, profit-driven
+approach to global expansion. These companies rose to the top of China's huge domestic market
+before setting their sights on global growth. But the idea was the same: to be present in as many
+countries as possible, to respect local rules and regulations when necessary, and to compete fiercely.
+In doing so, they have made the most generous use of Beijing's policy and financial support.
+Then there are the national corporations, which are more willing to clearly align themselves with
+the priorities of their respective states. These firms are working with and partnering with the
+government in a variety of key areas, including cloud, ai, and cybersecurity. They generate huge
+revenues by selling their products to governments and use their expertise to guide the actions of
+those same governments. The companies closest to the national model are in China. Huawei and SMIC
+are China's national leaders in 5G and semiconductors.
+Today, even historically globalist U.S. corporations are tempted by the national champion model.
+Microsoft's growing role in carving out digital space on behalf of the U.S. and allied democracies and
+targeting misinformation spread by state actors and international criminal organizations are signs of
+this.
+Some of the world's most powerful tech firms fall into the group of techno-utopians, led by
+charismatic visionaries who see technology not just as a global business opportunity, but as a
+potentially revolutionary force in human affairs. Unlike the other two groups, this camp focuses on the
+personalities and ambitions of tech CEOs rather than the operations of the companies.
+Elon Musk, CEO of Tesla and SpaceX, is the most well-known example with his clear ambition to
+reinvent transportation, connect computers to the human brain, and colonize Mars, making humanity
+a "multiplanetary species." Musk is also providing space rockets capacity to the US government, but he
+is mainly focused on dominating near-space orbit and creating a future where tech companies help
+societies move beyond the concept of nation-states.
+While China has a more statist tendency than those in the United States, it still has its globalists
+and national champions. But it no longer has its own techno-utopians. The CCP once glorified Jack Ma,
+the co-founder of Alibaba and the country's most prominent entrepreneur, and Alibaba changed the
+way people buy and sell goods. However, the party reined him in after he gave a speech in October
+2020 criticizing financial regulators for stifling innovation.
+Beijing has now taken Ma and Alibaba under much tighter control. This is a cautionary tale for
+techno-utopians in China who might consider challenging the state.
+Despite this, China depends on the digital infrastructure provided by the likes of Ma to increase
+productivity and living standards, thereby ensuring the long-term survival of the CCP. China's
+authoritarianism makes it stronger in regulating the digital space and its comrades who build and
+maintain it, but Beijing ultimately faces the same risks as Washington and Brussels. If it tightens its
+hand too much, it risks damaging the country itself by stifling innovation.
+As tech companies and governments compete for control over the digital space, tech giants will
+operate in one of three geopolitical scenarios: where the state rules and rewards national leaders; a
+space where corporations take control over the digital space and empower globalists, or a space
+where the state disappears and techno-utopians rise.
+In the first scenario, together with national corporations under the control of the state, it
+strengthens its role as the dominant provider of security, regulation and public goods. The United
+States rewards "indigenous-national-patriotic" companies that use their resources to support national
+goals. The government hopes that strengthening next-generation technology-enabled services for
+education, health care and other components of the social contract will increase its legitimacy in the
+eyes of middle-class voters.
+Beijing and other authoritarian governments are pushing for self-sufficiency and nurturing their
+own national champions while competing for influence in global markets. China's private tech sector is
+becoming less independent, and tech companies can no longer go public on international stock
+exchanges.
+Europe is the biggest loser here, because it lacks technological companies with financial capacity
+or technological power. With the US-China tech cold war making national security a dominant priority
+in the tech space, Europe's tech sector has no choice but to follow Washington's agenda.
+As the United States and China diverge over technology, companies that can reassert themselves
+as national champions are rewarded. Washington and Beijing are pouring resources into tech firms to
+align with their national goals. Companies like Amazon and Microsoft may not have a hard time
+adapting to this new order. Both companies are already competing to provide cloud services to the US
+government and intelligence agencies.
+In the second scenario, the barriers to the growth and expansion of global companies are
+removed, and instead of having to choose between the US and China, they can continue to offer their
+own unique technology ecosystem that appeals to the elites in both San Francisco and Shanghai.
+Global leaders like Apple and Google argue that for such a scenario to happen, regulations that
+could restrict their global operations would result in the loss of market opportunities, innovation, and
+ultimately, the ability of governments to create jobs and meet global challenges. Instead of
+acknowledging a technological cold war, companies are pressuring governments to agree on a set of
+common rules that protect a global market for hardware, software, and data.
+Global companies need stability to succeed in the next decade. Their greatest fear is that the
+United States and China will continue to diverge, forcing them to choose sides in an economic war
+that will increase the obstacles to their attempts to globalize their business.
+The last scenario is the erosion of the state. In this case, techno-utopians can replace governments
+that have failed to create prosperity and stability. In this scenario, confidence in the dollar as a global
+reserve collapses. One or more blockchain-based currencies become valid on a global scale.
+The fragmentation of central authority makes the world significantly less capable of addressing
+transnational challenges. A generation ago, it was hoped that the internet would accelerate
+globalization, which is transforming the economy and politics, that the digital age would promote the
+unrestricted flow of information and challenge authoritarian conservatives. Today, the picture is
+different: the concentration of power in the hands of a few big tech companies and the struggle of US,
+China and EU-based power blocs for dominance over each other and big tech companies over the
+digital space have led to a much more fragmented digital landscape.
+The United States believes that its foremost geopolitical imperative is to prevent displacement by
+its techno-authoritarian rival, China. China's top priority is to prevent the further expansion of a
+coalition of advanced industrial democracies and to ensure that it can stand on its own feet
+economically and technologically.
+On the other hand, the world's largest technology firms are evaluating how best to position
+themselves for long-term competition as the US-China rivalry deepens. National corporations will push
+for more government subsidies and preferential treatment of their competitors. Globalists will argue
+that if governments turn inward and adopt a refuge mentality, they will not be able to maintain
+economic and technological competitiveness in the long run. National champions and globalists will
+argue over who will shape government policy, while techno-utopians will use it to explore new
+frontiers in the digital space or explore new approaches to providing essential services.
+Technology Governance and the Future of the Internet
+The Internet and its associated technologies are global endeavors. Their development depended
+on human ingenuity and labor from all over the world. They required knowledge sharing, open-source
+development, and scientific collaboration across borders. The most radical contribution of internet
+technology to history is based on fiber optic cables crossing the seabed.
+Almost from its inception, idealists saw potential in the Internet to help bridge divisions among
+people. Digital connectivity spread rapidly in the post-Cold War era, when globalization increased and
+democracy triumphed over many. Techno-globalization has taken root as an ideal among those who
+believe in free and open exchange, both as a virtue in itself and as a means of spreading political and
+economic freedoms.
+For decades, diplomats and intellectuals from the United States and many other countries have
+promoted the ideal of "one internet, one global community, and a shared body of knowledge that
+benefits and unites us all," as Secretary of State Hillary Clinton put it in her landmark 2010 Internet
+freedom speech.
+But utopian techno-globalist visions never materialized. Criminal groups have launched
+ransomware attacks that have paralyzed transnational shipping companies and damaged global trade.
+Systemic issues in the digital appliance market have led to fundamental vulnerabilities in everything
+from connected thermostats to industrial control systems used by electricity and water utilities. From
+elections to vaccines, disinformation poses acute local and global challenges.
+Now we are moving towards a new vision of technological development. A world divided between
+rival, techno-democracies and techno-autocracies, which rely on their own trusted hardware and
+software suppliers to defend against malicious interference.
+India, the United States and other former champions of a global Internet have been trying to exert
+more control over networks over the past four years. They are trying to sever the operational and
+supply chain ties of authoritarian governments, especially with China.
+In the midst of this change, official rhetoric has abandoned the "global" when talking about
+technology and the internet. The Trump administration's 2018 National Cyber Strategy aimed to
+"promote an open, interoperable, trustworthy, and secure Internet," but not necessarily a global
+Internet.
+Secretary of State Mike Pompeo's Clean Network initiative calls for the removal of "untrusted"
+Chinese apps from US stores and the keeping of US data away from Chinese-operated cloud systems.
+The government of India's nationalist prime minister, Narendra Modi, recently approved a 2020 ban
+on dozens of Chinese software applications.
+Distrust of the global internet goes beyond nationalist politicians. A wide range of cybersecurity,
+data governance, and industrial policy experts identify integration between the U.S. and China in
+hardware supply chains and online services as a risk to national security. Questions about the integrity
+of the 2016 U.S. presidential election have led to broad fears that the Internet could undermine
+democratic institutions.
+Today, many democracies are making efforts to build consensus on countering China and other
+countries that identify with digital authoritarianism. For example, the UK-led D-10 is looking for
+alternatives to China's telecommunications firm Huawei in the rollout of 5G technology. These efforts
+are not worthless, but they represent a defensive and reactive response to a deeper problem. At best,
+these initiatives can allow like-minded countries to reunite and find common ground before facing
+global challenges.
+A permanent technological divide is unlikely, costly, and impractical. A better approach would
+recognize from the outset that the development of the Internet and technology has always been
+global and cannot be easily broken up between rival political blocs. Dividing the internet into two or
+more independent networks at the infrastructure level would mean replicating entire highly complex
+supply chains; This would be extremely costly, carbon-inefficient, and impractical, even if possible in
+the first place. Nor will such cracks prevent innovations or threats (including malicious attacks and
+natural disasters) from transcending political divisions.
+A sharp technological split is not only unrealistic, but also undesirable. Embracing a trend toward
+politically defined technological ecosystems would undermine the open ethos that nurtures and
+benefits free societies and support the top-down, control ethos favored by oppressive regimes. And if
+competitors are less dependent on each other, they have less incentive to avoid attacks on each
+other's critical infrastructure.
+Policymakers must adopt a global vision that avoids the folly of believing that technical systems
+and industrial supply chains can be completely walled off from countries like China. They must develop
+solutions that recognize the value and inevitability of international connectivity.
+Moreover, the United States, home to many of the companies and individuals that most influence
+the Internet experience in the world, has a special role that it cannot ignore. Firms like Google and
+Facebook shape how privacy and free speech rights are protected or abused, and they reside in the
+United States.
+The United States and the European Union have long been at odds over data governance, despite
+their many shared interests and values. However, efforts to bring together an international,
+democratic, rights-respecting coalition on technology governance will fail if they do not recognize that
+such a project is inherently global.
+Innovation as a New Source of Global Power
+The power of innovation is the ability to invent, adopt, and adapt new technologies, it is based on
+a cycle of invention, adoption, and adaptation and reinvention. It's a feedback loop that fuels further
+innovation. The main reason why it provides such a huge advantage is that this cycle, once it occurs,
+brings forth more innovation. In this respect, technological developments have become a source of
+great inequality between people, society and countries. Rather than natural resource wealth or
+superiority in a particular field, the source of a country's strength now lies in its ability to constantly
+innovate and have technology in its ability.
+The ability to innovate faster and better will change the foundations on which military, economic,
+and cultural power currently rests, and will determine the outcome of great power competition.
+Technology and Innovation also shape economic power by giving governments leverage over
+supply chains and the ability to set rules for others. It is not surprising that many countries in Africa,
+where the raw materials used by Huawei in the products are located, depend on the infrastructure
+provided by China.
+Once any link in the innovation cycle is broken, a country's ability to innovate effectively is broken.
+In this respect, the advantage of countries that have benefited from structural advantages in
+technology until now is now decreasing compared to the past.
+In this context, the competition between the United States and China is as much competition
+between systems as it is between states. Both have their own advantages and disadvantages.
+In the race for technological supremacy, Beijing's advantage is that it has a system that is entirely
+based on public funds and is publicly driven, has the right state-supported strategies and a great
+ambition to implement these strategies.
+In 2015, the Chinese Communist Party put forward the "Made in China 2025" strategy to achieve
+self-sufficiency in high-tech industries such as telecommunications and AI. As part of this strategy,
+China's economic plan was unveiled, which aims to increase both domestic and foreign demand for its
+goods and aims at "dual circulation."
+In line with this strategy, billions of dollars are poured into public-private partnerships, direct
+subsidies to private companies and support to state-backed companies to ensure the country's
+prominence. In China's civil-military fusion model, which involves state-driven cooperation between
+civilian and military R&D, the government encourages internal competition and funds emerging
+winners as "national champions." These companies play a dual role in maximizing business success
+and advancing China's national security interests.
+The American model, on the other hand, is based on a different set of special actors. The federal
+government provides funding for basic science, but largely leaves innovation and commercialization to
+the market.
+For a long time, this model, the triad of government, industry, and academia, was the primary
+source of American innovation. This collaboration has enabled many technological breakthroughs,
+from the Moon landing to the internet.
+However, with the end of the Cold War, the U.S. government steadily reduced the amount
+allocated to applied research and basic research. In 2015, the share of state funding for basic research
+was increased by World War II. It fell below 50 percent for the first time since the end of World War
+II. In the process, it helped accelerate commercialization with the rise of venture capital, but the
+deterioration of the geometry of innovation, which shows the role of key players such as the public,
+private and university in driving technological progress, has increased the problem of financing highlevel scientific research.
+The reasons for Washington's reluctance to fund science, which serves as the foundation of its
+innovation power, are structural. Innovation requires long-term investments but requires risk and
+occasional failure. The U.S. government, on the other hand, operates on a single-year budget cycle
+and a maximum of two years of political cycle. Despite these obstacles, the American success story is
+still rooted in a strong blend of inspiring ambitions, startup-friendly legal and tax regimes, and a
+culture of openness that allows entrepreneurs. However, this may not be enough.
+The United States had an advantage when it came to employing highly skilled immigrants.
+However, the rising xenophobia, racist and anti-immigrant policies in recent years have started to
+make the USA lose this advantage. If the United States closes its doors to skilled immigrants, it risks
+losing its innovative advantage.
+The United States currently has an advantage in the field of AI technologies. While China still lags
+behind the United States in attracting the best minds in AI, the availability of large resources allocated
+could help China move forward at record speed, as it did with 4G and 5G, and Beijing could achieve its
+goal of becoming the global leader in artificial intelligence by 2030 sooner than expected.
+The United States still has an advantage in the field of quantum technology. However, China is also
+assertive in this area. Over the past decade, China has invested heavily in quantum technology. In
+particular, China is working to build quantum computers powerful enough to easily break today's
+encryption. Once China succeeds in this, all communications encrypted by non-quantum methods
+around the world will be at risk.
+China is also actively trying to catch up with the United States in synthetic biology. Since 2019,
+Chinese investment in synthetic biology has surpassed that of the United States. When it comes to
+semiconductors, the battle has become very fierce. As we detailed in the previous section, China had
+very ambitious goals of producing next-generation chips, but in October 2022, the Biden
+administration took a series of measures to restrict China in this area. However, Chinese companies
+control 85 percent of the processing of rare earth minerals required for these chips and other critical
+electronics, giving them a significant advantage over their competitors.
+The United States has a head start in the innovation race, but it can't be sure it will stay there. To
+remain an innovation superpower and to compete with China, it requires the United States to
+revitalize interaction between government, the private sector and academia and invest billions of
+dollars in key areas of technological competition. The old mantra of Silicon Valley applies not only in
+industry, but also in geopolitics: innovate or die.
