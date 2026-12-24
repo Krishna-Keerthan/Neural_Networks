@@ -4,7 +4,7 @@ import torch
 import torch.nn.functional as F
 import torch.nn as nn
 import fitz
-
+import pymupdf
 
 
 # Get TEXT from novel
@@ -18,7 +18,7 @@ import fitz
 
 # novel_text = "".join(novel_text)
 
-with open('D:/VS_CODE/Neural_Networks/GPT/input.txt') as f:
+with open('D:/VS_CODE/Neural_Networks/GPT/input.txt', encoding='utf-8') as f:
     TEXT = f.read()
 
 chars = sorted(list(set(TEXT)))
@@ -30,12 +30,15 @@ torch.manual_seed(15484118629423)
 
 # Hyperparamaters
 vocab_size = len(chars)                 # Number of unique tokens
-block_size = 32                         # How many independent seq will we process in parallel?
-batch_size = 16                         # What is the maximize context length for prediction?
-n_dimensions = 32                       # Dimensions for embeddings (token + postions)
-head_size = 16                          # Heads for the Attention score
-epochs = 10000
+block_size = 128                         # Maximum context length (characters per sequence)
+batch_size = 16                         # Number of sequences processed in parallel
+n_dimensions = 192                       # Dimensions for embeddings (token + postions)
+epochs = 5000
 weight_decay = 0.01
+dropout = 0.2
+num_block_layers = 3
+num_heads = 6
+device = 'cuda' if torch.cuda.is_available() else 'cpu'
 
 # Simple Encoder and Decoder
 stoi = {s:i for i, s in enumerate(chars)}
@@ -65,7 +68,7 @@ def get_batch(split):
 
 # Self Attention
 class Head(nn.Module):
-    def __init__(self, n_dimensions) -> None:
+    def __init__(self, n_dimensions, head_size) -> None:
         super().__init__()
         self.query = nn.Linear(n_dimensions, head_size)
         self.key   = nn.Linear(n_dimensions, head_size)
@@ -79,7 +82,7 @@ class Head(nn.Module):
         value = self.value(X)
 
         wei = query @ key.transpose(-2,-1)
-        wei *= (head_size**-0.5)
+        wei *= (key.shape[-1]**-0.5)
         wei = wei.masked_fill(self.tril[:T, :T] == 0, float('-inf'))
         wei = F.softmax(wei, dim=-1)
 
@@ -89,12 +92,49 @@ class Head(nn.Module):
 
 # Multi Head Self Attention
 class MulitHeadAttention(nn.Module):
-    def __init__(self, num_heads, head_size ) -> None:
+    def __init__(self, num_heads, n_dimensions ) -> None:
         super().__init__()
-        self.heads = nn.ModuleList([Head(head_size) for _ in range(num_heads)])
+
+        assert n_dimensions % num_heads == 0
+
+        head_size = n_dimensions // num_heads
+    
+        self.heads = nn.ModuleList([Head(n_dimensions, head_size) for _ in range(num_heads)])
+        self.proj = nn.Linear(n_dimensions, n_dimensions)
+        self.dropout = nn.Dropout(dropout)
 
     def forward(self, X):
-        return torch.cat([h(X) for h in self.heads], dim=1)
+        out =  torch.cat([h(X) for h in self.heads], dim=-1)
+        out = self.proj(out)
+        out = self.dropout(out)
+        return out
+
+class FeedForward(nn.Module):
+    def __init__(self, n_dimensions) -> None:
+        super().__init__()
+        self.net = nn.Sequential(
+            nn.Linear(n_dimensions, 4*n_dimensions),
+            nn.ReLU(),
+            nn.Linear(4*n_dimensions, n_dimensions),
+            nn.Dropout(dropout)
+        )
+
+    def forward(self, X):
+        return self.net(X)
+
+
+class Block(nn.Module):
+    def __init__(self, n_dimensions, num_heads) -> None:
+        super().__init__()
+        self.sa = MulitHeadAttention(num_heads, n_dimensions)
+        self.ffwd = FeedForward(n_dimensions)
+        self.ln1 = nn.LayerNorm(n_dimensions)
+        self.ln2 = nn.LayerNorm(n_dimensions)
+
+    def forward(self, x):
+        x = x + self.sa(self.ln1(x))
+        x = x + self.ffwd(self.ln2(x))
+        return x
 
 
 # Bigram Model
@@ -103,7 +143,8 @@ class CharacterLevelSelfAttentionLanguageModel(nn.Module):
         super().__init__()
         self.token_embed = nn.Embedding(vocab_size, n_dimensions)
         self.position_embed = nn.Embedding(block_size, n_dimensions)
-        self.sa_heads = MulitHeadAttention(4, n_dimensions//4)
+        self.blocks = nn.Sequential(*[Block(n_dimensions, num_heads) for _ in range(num_block_layers)])
+        self.layer_norm = nn.LayerNorm(n_dimensions)
         self.lm_head = nn.Linear(n_dimensions, vocab_size)
 
 
@@ -114,17 +155,17 @@ class CharacterLevelSelfAttentionLanguageModel(nn.Module):
         tokens = self.token_embed(input)
         postions = self.position_embed(position)
         x = tokens + postions
-        x = self.sa_heads(x)
+        x = self.blocks(x)
+        x = self.layer_norm(x)
         logits = self.lm_head(x)
+
+        loss = None
 
         if target is not None:
             B, T, C = logits.shape
-            logits = logits.view(B*T, C)
-            target = target.view(B*T)
-            loss = F.cross_entropy(logits, target)
-        else: 
-            loss = None
-    
+            flat_logits = logits.view(B*T, C)
+            flat_target = target.view(B*T)
+            loss = F.cross_entropy(flat_logits, flat_target)
 
         return logits, loss
 
@@ -145,12 +186,14 @@ class CharacterLevelSelfAttentionLanguageModel(nn.Module):
         return idx
 
 
-model = CharacterLevelSelfAttentionLanguageModel()
+model = CharacterLevelSelfAttentionLanguageModel().to(device)
 optimizer = torch.optim.AdamW(model.parameters(), lr=1e-3, weight_decay=weight_decay)
 
 
 for steps in range(epochs):
     xb, yb = get_batch('train')
+
+    xb, yb = xb.to(device), yb.to(device)
 
     optimizer.zero_grad()
 
@@ -160,7 +203,8 @@ for steps in range(epochs):
 
     optimizer.step()
 
-    print(f"Steps: {steps} :: Loss : {loss}")
+    if steps % 1000 == 0:
+        print(f"Steps: {steps} :: Loss : {loss.item():.4f}")
 
 
 @torch.no_grad()
@@ -174,6 +218,7 @@ def estimate_loss():
 
         for _ in range(100):
             xb, yb = get_batch(split)
+            xb, yb = xb.to(device), yb.to(device)
             _, loss = model(xb, yb)
             losses.append(loss.item())
 
@@ -186,8 +231,8 @@ def estimate_loss():
 print("Validation loss: ", estimate_loss())
 
 
-
-idx = torch.zeros((1,1), dtype=torch.long)
-matrix = model.generate(idx, max_new_tokens=100)[0]
+model.eval()
+idx = torch.zeros((1,1), dtype=torch.long, device=device)
+matrix = model.generate(idx, max_new_tokens=500)[0]
 result = decode(matrix.tolist())
 print("Result: ", result)
